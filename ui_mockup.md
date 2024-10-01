@@ -1,0 +1,1 @@
+![ui_mockup](https://github.com/moevm/nosql2h24-citations/blob/main/docs/ui_mockup.png)
